@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <radialGradient id="avBg" cx="50%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#1b3022"/>
+      <stop offset="100%" stop-color="#0a120c"/>
+    </radialGradient>
+    <linearGradient id="goldRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0e6c4"/>
+      <stop offset="50%" stop-color="#c9b470"/>
+      <stop offset="100%" stop-color="#8b7338"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#avBg)"/>
+  <circle cx="160" cy="160" r="144" fill="none" stroke="url(#goldRing)" stroke-width="3" stroke-opacity="0.55"/>
+  <circle cx="160" cy="160" r="128" fill="none" stroke="#33452f" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="160" cy="116" r="38" fill="#14231a" stroke="url(#goldRing)" stroke-width="3"/>
+  <path d="M96 246c8-42 36-64 64-64s56 22 64 64" fill="#14231a" stroke="url(#goldRing)" stroke-width="3" stroke-linecap="round"/>
+  <text x="160" y="128" fill="#f0e6c4" font-family="Georgia, serif" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="3">SP</text>
+  <text x="160" y="276" fill="#c9b470" font-family="monospace" font-size="11" text-anchor="middle" letter-spacing="3">SURYAPRASATH P</text>
+</svg>
